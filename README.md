@@ -8,11 +8,11 @@ The project analyzes 9,800 order lines of Superstore sales from 2015 to 2018. It
 
 ## Team Members & Roles & Responsibilities
 
-| Gannat Tharwat | Team Leader | Tableau story, SQL database and queries, final presentation |
-| Mohamed Ragab | Team Member | Power BI interactive report |
-| Alaa Adel | Team Member | Python analysis and dashboard, Excel dashboard |
-| Gomaa Mohamed | Team Member | Excel PivotTables and dashboard |
-| Halima Ezzat | Team Member | Tableau dashboards |
+-  Gannat Tharwat | Team Leader | Tableau story, SQL database and queries, final presentation |
+-  Mohamed Ragab | Team Member | Power BI interactive report |
+- Alaa Adel | Team Member | Python analysis and dashboard, Excel dashboard |
+- Gomaa Mohamed | Team Member | Excel PivotTables and dashboard |
+-  Halima Ezzat | Team Member | Tableau dashboards |
 
   ## Work Plan
 
