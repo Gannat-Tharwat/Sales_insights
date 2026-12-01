@@ -16,32 +16,32 @@ The project analyzes 9,800 order lines of Superstore sales from 2015 to 2018. It
 
   ## Work Plan
 
-| 1. Understanding data |
-| 2. Data Cleaning | 
-| 3. Data Analysis | 
-| 4. Interactive Dashboards |
-| 5. Insights & Recommendations |
-| 6. Documentation & Presentation | 
+-  Understanding data |
+-  Data Cleaning | 
+-  Data Analysis | 
+-  Interactive Dashboards |
+-  Insights & Recommendations |
+-  Documentation & Presentation | 
 
 ## Key Performance Indicators (KPIs)
 
 The project focuses on the following KPIs:
-| 1 | Total Sales | $2.26M |
-| 2 | Total Orders | 4,922 |
-| 3 | Total Customers | 793 |
-| 4 | Average Order Value | $459 |
-| 5 | Total Products | 1,861 |
-| 6 | Total Product Categories | 3 categories, 17 sub-categories |
-| 7 | Product Sales Contribution % | Technology 37%, Furniture 32%, Office Supplies 31% |
-| 8 | Sales Growth % (Year over Year) | 2017: about +30%, 2018: about +20% |
-| 9 | Regional Sales Contribution % | West 31%, East 30%, Central 22%, South 17% |
-| 10 | Top Performing Region | West ($710K) |
-| 11 | Top Performing State | California ($446K) |
-| 12 | Peak Sales Quarter | Q4 (38.5% of yearly sales) |
+-  Total Sales | $2.26M |
+- Total Orders | 4,922 |
+-  Total Customers | 793 |
+-  Average Order Value | $459 |
+-  Total Products | 1,861 |
+-  Total Product Categories | 3 categories, 17 sub-categories |
+-  Product Sales Contribution % | Technology 37%, Furniture 32%, Office Supplies 31% |
+-  Sales Growth % (Year over Year) | 2017: about +30%, 2018: about +20% |
+-  Regional Sales Contribution % | West 31%, East 30%, Central 22%, South 17% |
+-  Top Performing Region | West ($710K) |
+-  Top Performing State | California ($446K) |
+-  Peak Sales Quarter | Q4 (38.5% of yearly sales) |
 
 ## Instructor
 
-[Fatimah Ehap Farouk]
+- [Fatimah Ehap Farouk]
 
 ## Google Drive
 
